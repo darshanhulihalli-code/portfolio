@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="SkillForge Online Learning Platform illustration">
+  <rect width="640" height="400" fill="#0F172A"/>
+  <rect x="44" y="44" width="552" height="312" rx="14" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+  <rect x="44" y="44" width="552" height="44" rx="14" fill="#0F172A"/>
+  <circle cx="72" cy="66" r="6" fill="#64748B"/>
+  <circle cx="94" cy="66" r="6" fill="#64748B"/>
+  <circle cx="116" cy="66" r="6" fill="#64748B"/>
+  <rect x="76" y="114" width="220" height="18" rx="4" fill="#38BDF8"/>
+  <rect x="76" y="146" width="320" height="12" rx="4" fill="#94A3B8" opacity="0.6"/>
+  <rect x="76" y="168" width="260" height="12" rx="4" fill="#94A3B8" opacity="0.4"/>
+  <!-- 3 course mini cards -->
+  <rect x="76" y="210" width="150" height="114" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="92" y="228" width="90" height="10" rx="3" fill="#38BDF8"/>
+  <rect x="92" y="248" width="118" height="8" rx="3" fill="#64748B"/>
+  <rect x="92" y="286" width="64" height="22" rx="6" fill="#0284C7"/>
+  <rect x="244" y="210" width="150" height="114" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="260" y="228" width="102" height="10" rx="3" fill="#34D399"/>
+  <rect x="260" y="248" width="110" height="8" rx="3" fill="#64748B"/>
+  <rect x="260" y="286" width="64" height="22" rx="6" fill="#059669"/>
+  <rect x="412" y="210" width="150" height="114" rx="10" fill="#0F172A" stroke="#334155"/>
+  <rect x="428" y="228" width="96" height="10" rx="3" fill="#FBBF24"/>
+  <rect x="428" y="248" width="114" height="8" rx="3" fill="#64748B"/>
+  <rect x="428" y="286" width="64" height="22" rx="6" fill="#0284C7"/>
+</svg>

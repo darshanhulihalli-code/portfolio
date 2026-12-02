@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" width="480" height="540" role="img" aria-labelledby="avatarTitle avatarDesc">
+  <title id="avatarTitle">Profile Illustration for Darshan Hulihalli</title>
+  <desc id="avatarDesc">Minimalist editorial portrait placeholder showing initials DH and academic details for Rajeev Institute of Technology, Hassan.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="540" rx="24" fill="url(#bgGrad)"/>
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#93C5FD" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="120" x2="480" y2="120"/>
+    <line x1="0" y1="240" x2="480" y2="240"/>
+    <line x1="0" y1="360" x2="480" y2="360"/>
+    <line x1="120" y1="0" x2="120" y2="540"/>
+    <line x1="240" y1="0" x2="240" y2="540"/>
+    <line x1="360" y1="0" x2="360" y2="540"/>
+  </g>
+  <!-- Editorial silhouette avatar -->
+  <circle cx="240" cy="210" r="88" fill="url(#accentGrad)"/>
+  <circle cx="240" cy="186" r="34" fill="#F8FAFC"/>
+  <path d="M174 274 C174 236 306 236 306 274" fill="#F8FAFC"/>
+  <!-- Monogram badge -->
+  <rect x="64" y="346" width="352" height="130" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="240" y="392" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0F172A">Darshan Hulihalli</text>
+  <text x="240" y="422" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#475569">5th Semester · B.E. Student</text>
+  <text x="240" y="448" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1D4ED8">Rajeev Institute of Technology, Hassan</text>
+</svg>

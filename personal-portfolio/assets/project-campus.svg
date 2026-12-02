@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Sample Student Project Card placeholder">
+  <rect width="640" height="400" fill="#F1F5F9"/>
+  <rect x="64" y="64" width="512" height="272" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="96" y="100" width="130" height="130" rx="12" fill="#E2E8F0"/>
+  <path d="M124 194 L152 156 L176 180 L194 162 L212 194 Z" fill="#94A3B8"/>
+  <circle cx="144" cy="138" r="12" fill="#94A3B8"/>
+  <rect x="252" y="106" width="240" height="18" rx="4" fill="#0F172A"/>
+  <rect x="252" y="140" width="280" height="11" rx="3" fill="#64748B"/>
+  <rect x="252" y="162" width="250" height="11" rx="3" fill="#64748B"/>
+  <rect x="252" y="184" width="200" height="11" rx="3" fill="#64748B"/>
+  <rect x="96" y="264" width="448" height="40" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-dasharray="6 4"/>
+  <text x="320" y="289" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#475569">Replace with Your Academic / Mini-Project Details</text>
+</svg>
